@@ -17,29 +17,44 @@ MOV -> `MOV [variable] [value]` -> assigns the variable a value
 **ONLY TWO VALUE OPERATIONS WORK SO FOR EXAMPLE `ADD 1 1 1` WONT WORK CORRECTLY**
 
 `ADD [variable] [value]`: adds the value to the variable
+
 `SUB [variable] [value]`: subtracts the value from the variable
+
 `MUL [variable] [value]`: multiplies the variable by the value
-`END` finish execution when the program sees a END its like a break finishes the whole program 
+
+`END` finish execution when the program sees a END its like a break finishes the whole program
+
 `LOC [location]` names a line of code, so it can be jumped to from elsewhere
+
 `JUM [location]` jumps to the location specified
+
 `IF [value] [comparison] [value] JUMP [location]` if the condition is true, jump to the location specified
-    -[comparison] is one of the following operators: ==, !=, <, <=, > and >=
+
+`[comparison]` is one of the following operators: `==, !=, <, <=, > and >=`
 
 
 BETA FEATURES:
+
 `LST [variable] [value(s)]`
+
 `ALST [variable] [item you want to add]`
+
 `RLST [variable] [item you want to remove]`
 
 **DBUG your code needs to contain the following**
+
 `LOC SDBUG` -> start for DBUG
+
 `LOC EDBUG` -> end for DBUG
 
 
 **DATA types**
 
-integers -> Standard math operations
-strings -> Support for literals and variable-stored text.
-variables -> Globally scoped, identified by `< >` brackets.
-(BETA)LST -> changeable and ordered, identified by `[ ]` brackets make it into a syntax cheat sheet with explanations etc. 
-TYSM!!
+`integers` -> Standard math operations
+
+`strings` -> Support for literals and variable-stored text.
+
+`variables` -> Globally scoped, identified by `< >` brackets.
+
+`(BETA)LST` -> changeable and ordered, identified by `[ ]` brackets
+
